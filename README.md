@@ -6,6 +6,12 @@ Senior Full-Stack & Backend Engineer with **7+ years** of experience building sc
 
 `TypeScript` · `Node.js` · `NestJS` · `React` · `Next.js` · `PostgreSQL` · `Redis` · `AWS` · `Terraform`
 
+### Open-Source Apps
+
+| App | Platform | Description |
+| :--- | :--- | :--- |
+| [**Kodgir (کدگیر)**](https://github.com/amir-valizadeh/kodgir) | Android (GPL-3.0) | 100% offline Persian & English OTP / dynamic password auto-copier ([Website](https://kodgir.amirvalizadeh.dev/)) |
+
 ### Open-Source CLI Tools
 
 | Tool | Command | Description |
