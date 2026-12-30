@@ -1,6 +1,12 @@
-*Beauty lies in simplicity.*
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+    <img alt="Amir Valizadeh — @amir-valizadeh & @amir-valizadeh-work" src="assets/banner-dark.svg" width="840">
+  </picture>
+</p>
 
-Senior Full-Stack & Backend Engineer with **7+ years** of experience building scalable distributed systems, high-performance web applications, and developer tooling. Currently at **Ceres Technology**, based in Yerevan, Armenia.
+*Beauty lies in simplicity.*
 
 ### Core Stack
 
@@ -23,4 +29,4 @@ Senior Full-Stack & Backend Engineer with **7+ years** of experience building sc
 
 ### Links
 
-[amirvalizadeh.dev](https://amirvalizadeh.dev) · [LinkedIn](https://www.linkedin.com/in/amir-valizadeh-profile) · [NPM](https://www.npmjs.com/~amir-valizadeh) · [amirvalizadehg@gmail.com](mailto:amirvalizadehg@gmail.com)
+[amirvalizadeh.dev](https://amirvalizadeh.dev) · [Work GitHub](https://github.com/amir-valizadeh-work) · [LinkedIn](https://www.linkedin.com/in/amir-valizadeh-profile) · [NPM](https://www.npmjs.com/~amir-valizadeh) · [amirvalizadehg@gmail.com](mailto:amirvalizadehg@gmail.com)
