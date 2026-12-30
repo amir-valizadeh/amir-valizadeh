@@ -6,6 +6,14 @@
   </picture>
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/amir-valizadeh/amir-valizadeh/assets/dark-heatmap.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/amir-valizadeh/amir-valizadeh/assets/light-heatmap.svg">
+    <img alt="Combined GitHub contributions — @amir-valizadeh & @amir-valizadeh-work" src="https://raw.githubusercontent.com/amir-valizadeh/amir-valizadeh/assets/dark-heatmap.svg" width="840">
+  </picture>
+</p>
+
 *Beauty lies in simplicity.*
 
 ### Core Stack
